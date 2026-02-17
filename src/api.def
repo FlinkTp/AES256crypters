@@ -1,0 +1,5 @@
+LIBRARY api
+EXPORTS
+    aes_create @1
+    aes_delete @2
+    aes_handle_file @3

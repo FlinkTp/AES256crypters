@@ -1,0 +1,5 @@
+LIBRARY core
+EXPORTS
+    create_core @1
+    handle_core @2
+    delete_core @3
