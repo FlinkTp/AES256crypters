@@ -66,7 +66,6 @@ COREAPI void* create_core(void* num)
     {
         size_t *v=static_cast<size_t*>(num);
         int idx=v[3];
-        // FIX: idx contains direction bit, so we check if (idx >> 1) is within [0, 8)
         if((idx>>1)<0 || (idx>>1)>=8)
             return nullptr;
         CorePack* ctx=new CorePack;
